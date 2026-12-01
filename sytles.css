@@ -96,10 +96,12 @@ body{
     
 }
 .buttons{
-    position:relative;
-    top:50px;
-    right:540px;
-    
+    display:flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    top:60px;
+    right:400px;
 }
 .new{
     color:white;
@@ -173,7 +175,7 @@ input:focus{
   position: absolute;
   right: -105px;
   opacity: 0;
-  background-color: rgb(12, 12, 12);
+  background-color: rgba(114, 114, 114, 0.3);
   color: white;
   padding: 5px 10px;
   border-radius: 5px;
