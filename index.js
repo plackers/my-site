@@ -30,6 +30,26 @@ function remove() {
 btn2.addEventListener('click', remove);
 
 function download(){
-    alert("downloading...");
+    // Add anything typed in the box that hasn't been added yet
+    print();
+
+    const links = Array.from(list.querySelectorAll('li')).map(li => li.textContent);
+
+    if (links.length === 0) {
+        alert("Add at least one link first.");
+        return;
+    }
+
+    // Save the links as a text file
+    const blob = new Blob([links.join('\n') + '\n'], { type: 'text/plain' });
+    const url = URL.createObjectURL(blob);
+
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'ezplaylist.txt';
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
 }
 btn.addEventListener('click', download);
