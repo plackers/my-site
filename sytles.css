@@ -1,15 +1,12 @@
-.title{
-    font-size: 30px;
-    font-family: Arial, Helvetica, sans-serif;
-    text-align: center;
-    font-weight: lighter;
-    color:white;
-    margin-right: 25%;
-    position: relative;
-    right: 70px;
-}
+
 body{
-    background-color: rgb(32, 31, 31);
+      width: 100%;
+  height: 100%;
+  --color: rgba(114, 114, 114, 0.3);
+  background-color: #191a1a;
+  background-image: linear-gradient(0deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent),
+      linear-gradient(90deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent);
+  background-size: 55px 55px;
 }
 .link{
     color:white;
@@ -24,30 +21,79 @@ body{
     left:600px;
     top:90px;
 }
-.button1{
-    background-color: rgb(43, 151, 29);
-    color:white;
-    font-family: Arial, Helvetica, sans-serif;
-    border: none;
-    font-weight:bold;
-    border-radius: 5px;
-    position:relative;
-    right:15px;
+.button1 {
+  display: flex;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 0.7em 1.4em 0.7em 1.1em;
+  color: white;
+  background: #ad5389;
+  background: linear-gradient(
+    0deg,
+    rgba(20, 167, 62, 1) 0%,
+    rgba(102, 247, 113, 1) 100%
+  );
+  border: none;
+  box-shadow: 0 0.7em 1.5em -0.5em #14a73e98;
+  letter-spacing: 0.05em;
+  border-radius: 20em;
 }
+
+.button1 svg {
+  margin-right: 6px;
+}
+
+.button1:hover {
+  box-shadow: 0 0.5em 1.5em -0.5em #14a73e98;
+}
+
+.button1:active {
+  box-shadow: 0 0.3em 1em -0.5em #14a73e98;
+}
+
 .button1:hover{
     background-color: rgb(36, 139, 23);
     
 }
-.button2:hover{
-    background-color: rgb(182, 45, 11);
+.button2 {
+  display: flex;
+  align-items: center;
+  font-family: Arial, Helvetica, sans-serif;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 16px;
+  padding: 0.7em 1.4em 0.7em 1.1em;
+  color: white;
+  background: #ad5389;
+  background: linear-gradient(
+    0deg,
+    rgb(235, 33, 6) 0%,
+    rgb(182, 51, 12) 100%
+  );
+  border: none;
+  box-shadow: 0 0.7em 1.5em -0.5em #f72601c9;
+  letter-spacing: 0.05em;
+  border-radius: 20em;
 }
-.button2{
-    background-color: rgb(226, 46, 1);
-    color:white;
-    font-family: Arial, Helvetica, sans-serif;
-    border: none;
-    font-weight:bold;
-    border-radius: 5px;
+
+.button2 svg {
+  margin-right: 6px;
+}
+
+.button2:hover {
+  box-shadow: 0 0.5em 1.5em -0.5em #e9260498;
+}
+
+.button2:active {
+  box-shadow: 0 0.3em 1em -0.5em #eb040498;
+}
+
+.button2:hover{
+    background-color: rgb(233, 21, 5);
+    
 }
 .buttons{
     position:relative;
@@ -94,43 +140,95 @@ input:focus{
     box-shadow: none;
 }
 
+/* From Uiverse.io by vinodjangid07 */ 
 .button {
-  appearance: button;
-  backface-visibility: hidden;
-  background-color: #405cf5;
-  border-radius: 6px;
-  border-width: 0;
-  box-shadow: rgba(50, 50, 93, .1) 0 0 0 1px inset,rgba(50, 50, 93, .1) 0 2px 5px 0,rgba(0, 0, 0, .07) 0 1px 1px 0;
-  box-sizing: border-box;
-  color: #fff;
+  width: 50px;
+  height: 50px;
+  border: none;
+  border-radius: 50%;
+  background-color: rgb(27, 27, 27);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
-  font-family: -apple-system,system-ui,"Segoe UI",Roboto,"Helvetica Neue",Ubuntu,sans-serif;
-  font-size: 100%;
-  height: 44px;
-  line-height: 1.15;
-  margin: 12px 0 0;
-  outline: none;
-  overflow: hidden;
-  padding: 0 25px;
   position: relative;
-  text-align: center;
-  text-transform: none;
-  transform: translateZ(0);
-  transition: all .2s,box-shadow .08s ease-in;
-  user-select: none;
-  -webkit-user-select: none;
-  touch-action: manipulation;
-  position: relative;
-  top:30px;
-  right:120px;
+  transition-duration: .3s;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.11);
 }
 
-.button:disabled {
-  cursor: default;
+.svgIcon {
+  fill: rgb(214, 178, 255);
 }
 
-.button:focus {
-  box-shadow: rgba(50, 50, 93, .1) 0 0 0 1px inset, rgba(50, 50, 93, .2) 0 6px 15px 0, rgba(0, 0, 0, .1) 0 2px 2px 0, rgba(50, 151, 211, .3) 0 0 0 4px;
+.icon2 {
+  width: 18px;
+  height: 5px;
+  border-bottom: 2px solid rgb(182, 143, 255);
+  border-left: 2px solid rgb(182, 143, 255);
+  border-right: 2px solid rgb(182, 143, 255);
+}
+
+.tooltip {
+  position: absolute;
+  right: -105px;
+  opacity: 0;
+  background-color: rgb(12, 12, 12);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition-duration: .2s;
+  pointer-events: none;
+  letter-spacing: 0.5px;
+}
+
+.tooltip::before {
+  position: absolute;
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: rgb(12, 12, 12);
+  background-size: 1000%;
+  background-position: center;
+  transform: rotate(45deg);
+  left: -5%;
+  transition-duration: .3s;
+}
+
+.button:hover .tooltip {
+  opacity: 1;
+  transition-duration: .3s;
+}
+
+.button:hover {
+  background-color: rgb(150, 94, 255);
+  transition-duration: .3s;
+}
+
+.button:hover .icon2 {
+  border-bottom: 2px solid rgb(235, 235, 235);
+  border-left: 2px solid rgb(235, 235, 235);
+  border-right: 2px solid rgb(235, 235, 235);
+}
+
+.button:hover .svgIcon {
+  fill: rgb(255, 255, 255);
+  animation: slide-in-top 0.6s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+}
+
+@keyframes slide-in-top {
+  0% {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0px);
+    opacity: 1;
+  }
 }
 .data{
     color:white;
@@ -144,4 +242,5 @@ li {
     color:white;
     font-size: 15px;
     font-family: Arial, Helvetica, sans-serif;
-}   
+}
+/* From Uiverse.io by adamgiebl */ 
