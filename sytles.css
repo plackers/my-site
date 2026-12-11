@@ -1,248 +1,241 @@
 
-body{
-      width: 100%;
-  height: 100%;
-  --color: rgba(114, 114, 114, 0.3);
-  background-color: #191a1a;
-  background-image: linear-gradient(0deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent),
-      linear-gradient(90deg, transparent 24%, var(--color) 25%, var(--color) 26%, transparent 27%,transparent 74%, var(--color) 75%, var(--color) 76%, transparent 77%,transparent);
-  background-size: 55px 55px;
+* {
+    box-sizing: border-box;
 }
-.link{
-    color:white;
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+
+    --color: rgba(114, 114, 114, 0.3);
+
+    background-color: #191a1a;
+
+    background-image:
+        linear-gradient(0deg, transparent 24%, var(--color) 25%,
+        var(--color) 26%, transparent 27%, transparent 74%,
+        var(--color) 75%, var(--color) 76%, transparent 77%),
+
+        linear-gradient(90deg, transparent 24%, var(--color) 25%,
+        var(--color) 26%, transparent 27%, transparent 74%,
+        var(--color) 75%, var(--color) 76%, transparent 77%);
+
+    background-size: 55px 55px;
+}
+
+/* Main container */
+
+.box {
+    width: 100%;
+    padding: 70px 20px;
+}
+
+/* Input section */
+
+.input {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Title */
+
+.title {
+    color: white;
     font-family: Arial, Helvetica, sans-serif;
-    font-weight: bold;
-    position:relative;
-    left:250px;
-    bottom: 40px;
+    font-weight: lighter;
+    font-size: 24px;
+    margin: 0;
 }
-.box1{
-    position: relative;
-    left:600px;
-    top:90px;
+
+/* Text input */
+
+input[type="text"] {
+    width: min(450px, 90vw);
+    height: 40px;
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 15px;
 }
+
+input:focus {
+    outline: none;
+    box-shadow: 0 0 5px #ad5389;
+}
+
+/* Buttons container */
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* Add button */
+
 .button1 {
-  display: flex;
-  align-items: center;
-  font-family: Arial, Helvetica, sans-serif;
-  cursor: pointer;
-  font-weight: 500;
-  font-size: 16px;
-  padding: 0.7em 1.4em 0.7em 1.1em;
-  color: white;
-  background: #ad5389;
-  background: linear-gradient(
-    0deg,
-    rgba(20, 167, 62, 1) 0%,
-    rgba(102, 247, 113, 1) 100%
-  );
-  border: none;
-  box-shadow: 0 0.7em 1.5em -0.5em #14a73e98;
-  letter-spacing: 0.05em;
-  border-radius: 20em;
+    display: flex;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 0.7em 1.4em 0.7em 1.1em;
+    color: white;
+
+    background: linear-gradient(
+        0deg,
+        rgba(20, 167, 62, 1) 0%,
+        rgba(102, 247, 113, 1) 100%
+    );
+
+    border: none;
+    box-shadow: 0 0.7em 1.5em -0.5em #14a73e98;
+    letter-spacing: 0.05em;
+    border-radius: 20em;
 }
 
 .button1 svg {
-  margin-right: 6px;
+    margin-right: 6px;
 }
 
 .button1:hover {
-  box-shadow: 0 0.5em 1.5em -0.5em #14a73e98;
+    box-shadow: 0 0.5em 1.5em -0.5em #14a73e98;
 }
 
 .button1:active {
-  box-shadow: 0 0.3em 1em -0.5em #14a73e98;
+    transform: scale(0.97);
 }
 
-.button1:hover{
-    background-color: rgb(36, 139, 23);
-    
-}
+/* Clear button */
+
 .button2 {
-  display: flex;
-  align-items: center;
-  font-family: Arial, Helvetica, sans-serif;
-  cursor: pointer;
-  font-weight: 500;
-  font-size: 16px;
-  padding: 0.7em 1.4em 0.7em 1.1em;
-  color: white;
-  background: #ad5389;
-  background: linear-gradient(
-    0deg,
-    rgb(235, 33, 6) 0%,
-    rgb(182, 51, 12) 100%
-  );
-  border: none;
-  box-shadow: 0 0.7em 1.5em -0.5em #f72601c9;
-  letter-spacing: 0.05em;
-  border-radius: 20em;
-}
+    display: flex;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 16px;
+    padding: 0.7em 1.4em 0.7em 1.1em;
+    color: white;
 
-.button2 svg {
-  margin-right: 6px;
+    background: linear-gradient(
+        0deg,
+        rgb(235, 33, 6) 0%,
+        rgb(182, 51, 12) 100%
+    );
+
+    border: none;
+    box-shadow: 0 0.7em 1.5em -0.5em #f72601c9;
+    letter-spacing: 0.05em;
+    border-radius: 20em;
 }
 
 .button2:hover {
-  box-shadow: 0 0.5em 1.5em -0.5em #e9260498;
+    box-shadow: 0 0.5em 1.5em -0.5em #e9260498;
 }
 
 .button2:active {
-  box-shadow: 0 0.3em 1em -0.5em #eb040498;
+    transform: scale(0.97);
 }
 
-.button2:hover{
-    background-color: rgb(233, 21, 5);
-    
-}
-.buttons{
-    display:flex;
-    align-items: center;
-    gap: 10px;
-    position: relative;
-    top:60px;
-    right:400px;
-}
-.new{
-    color:white;
-    font-family: Arial, Helvetica, sans-serif;
-    font-weight:lighter;
-    font-size: 25px;
-    position:relative;
-    left:150px;
-}
-.data{
-    color:white;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 25px;
-    position:relative;
-    left:1600px;
-}
-.box{
-    position: relative;
-    top:25px;
+/* Download button */
 
-}
-input[type ="text"] {
-    width: 450px;
-    height: 30px;
-    background-color: white;
-    border:none;
-    border-radius: 10px;
-    
-}
-.input{
-    display:flex;
-    margin: 0 auto;
-    justify-content: center;
-    
-}
-input:focus{
-    outline: none;
-    box-shadow: none;
-}
-
-/* From Uiverse.io by vinodjangid07 */ 
 .button {
-  width: 50px;
-  height: 50px;
-  border: none;
-  border-radius: 50%;
-  background-color: rgb(27, 27, 27);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  position: relative;
-  transition-duration: .3s;
-  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.11);
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgb(27, 27, 27);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    position: relative;
+    transition-duration: .3s;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.11);
 }
 
 .svgIcon {
-  fill: rgb(214, 178, 255);
+    fill: rgb(214, 178, 255);
 }
 
 .icon2 {
-  width: 18px;
-  height: 5px;
-  border-bottom: 2px solid rgb(182, 143, 255);
-  border-left: 2px solid rgb(182, 143, 255);
-  border-right: 2px solid rgb(182, 143, 255);
+    width: 18px;
+    height: 5px;
+    border-bottom: 2px solid rgb(182, 143, 255);
+    border-left: 2px solid rgb(182, 143, 255);
+    border-right: 2px solid rgb(182, 143, 255);
 }
 
 .tooltip {
-  position: absolute;
-  right: -105px;
-  opacity: 0;
-  background-color: rgba(114, 114, 114, 0.3);
-  color: white;
-  padding: 5px 10px;
-  border-radius: 5px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  transition-duration: .2s;
-  pointer-events: none;
-  letter-spacing: 0.5px;
-}
-
-.tooltip::before {
-  position: absolute;
-  content: "";
-  width: 10px;
-  height: 10px;
-  background-color: rgb(12, 12, 12);
-  background-size: 1000%;
-  background-position: center;
-  transform: rotate(45deg);
-  left: -5%;
-  transition-duration: .3s;
+    position: absolute;
+    right: -105px;
+    opacity: 0;
+    background-color: #333;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition-duration: .2s;
+    pointer-events: none;
 }
 
 .button:hover .tooltip {
-  opacity: 1;
-  transition-duration: .3s;
+    opacity: 1;
 }
 
 .button:hover {
-  background-color: rgb(150, 94, 255);
-  transition-duration: .3s;
-}
-
-.button:hover .icon2 {
-  border-bottom: 2px solid rgb(235, 235, 235);
-  border-left: 2px solid rgb(235, 235, 235);
-  border-right: 2px solid rgb(235, 235, 235);
+    background-color: rgb(150, 94, 255);
 }
 
 .button:hover .svgIcon {
-  fill: rgb(255, 255, 255);
-  animation: slide-in-top 0.6s cubic-bezier(0.250, 0.460, 0.450, 0.940) both;
+    fill: white;
+    animation: slide-in-top 0.6s ease both;
 }
 
 @keyframes slide-in-top {
-  0% {
-    transform: translateY(-10px);
-    opacity: 0;
-  }
+    0% {
+        transform: translateY(-10px);
+        opacity: 0;
+    }
 
-  100% {
-    transform: translateY(0px);
-    opacity: 1;
-  }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
 }
-.data{
-    color:white;
+
+/* Playlist */
+
+.box1 {
+    display: flex;
+    justify-content: center;
+    margin-top: 35px;
 }
+
 ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: min(450px, 90vw);
 }
+
 li {
-    color:white;
-    font-size: 15px;
+    color: white;
+    font-size: 16px;
     font-family: Arial, Helvetica, sans-serif;
+    padding: 12px;
+    margin-bottom: 10px;
+    background-color: rgba(114, 114, 114, 0.2);
+    border-radius: 8px;
+    overflow-wrap: anywhere;
 }
-/* From Uiverse.io by adamgiebl */ 
